@@ -4,10 +4,16 @@ function esc(s) {
 
 function prettyLabel(variant) {
   const key = String(variant?.key ?? "");
-  if (key === "async_norm_off") return "AsyncAI (normalization off)";
-  if (key === "async_norm_on") return "AsyncAI (normalization on)";
-  if (key === "elevenlabs") return "ElevenLabs";
+  if (key === "async_norm_on") return "async_flash_v1.0";
+  if (key === "elevenlabs") return "eleven_flash_v2_5";
   return String(variant?.label ?? variant?.key ?? "");
+}
+
+function orderedVariants(variants) {
+  const byKey = new Map();
+  for (const v of variants ?? []) byKey.set(String(v?.key ?? ""), v);
+  // Only keep: ElevenLabs first, then AsyncAI normalization on.
+  return [byKey.get("elevenlabs"), byKey.get("async_norm_on")].filter(Boolean);
 }
 
 function joinUrlPath(base, rel) {
@@ -35,7 +41,7 @@ function render(rows) {
     node.querySelector(".transcript-text").textContent = esc(row.transcript);
 
     const list = node.querySelector(".variant-list");
-    for (const v of row.variants ?? []) {
+    for (const v of orderedVariants(row.variants)) {
       const vNode = variantTpl.content.cloneNode(true);
       vNode.querySelector(".variant-label").textContent = esc(prettyLabel(v));
       vNode.querySelector(".variant-path").textContent = esc(v.path);
