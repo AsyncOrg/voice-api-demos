@@ -1,0 +1,14 @@
+Let me explain how your refund was calculated.
+
+The original ticket price was €75.60, and according to our policy we apply a 12.5 percent cancellation fee.
+So the fee amount is calculated as:
+
+fee = 75.60 × 0.125
+
+This equals approximately €9.45.
+
+Therefore, the final refund amount is:
+
+refund = 75.60 − 9.45 = €66.15
+
+You will receive this amount within 3 to 5 working days.

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TTS normalization comparisons</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <div class="kicker">Async Voice API • Experimental</div>
+            <h1>TTS normalization demo</h1>
+            <p class="muted">
+              Side-by-side audio samples for the same transcript: AsyncAI (norm off), AsyncAI (norm on), and ElevenLabs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="statusbar">
+        <div id="status" class="status muted">Loading…</div>
+      </div>
+      <div id="table" class="table"></div>
+    </main>
+
+    <template id="row-template">
+      <section class="row">
+        <div class="row-header">
+          <div class="row-title"></div>
+        </div>
+        <div class="row-grid">
+          <div class="cell transcript">
+            <div class="cell-title">Transcript</div>
+            <pre class="transcript-text"></pre>
+          </div>
+          <div class="cell variants">
+            <div class="cell-title">Audio</div>
+            <div class="variant-list"></div>
+          </div>
+        </div>
+      </section>
+    </template>
+
+    <template id="variant-template">
+      <div class="variant">
+        <div class="variant-label"></div>
+        <audio class="variant-audio" controls preload="none"></audio>
+        <div class="variant-path muted"></div>
+      </div>
+    </template>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+

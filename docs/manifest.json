@@ -1,0 +1,65 @@
+[
+  {
+    "id": "example 1",
+    "transcript": "Hello, thank you for calling CityRail customer support.\nI can see that your ticket with booking reference TR-2026-00451 was cancelled on March 18th, 2026 at 14:05.\n\nThe original ticket price was €52.75, and according to our refund policy, a 10 percent cancellation fee applies.\nThis means your refund amount will be €47.48, which will be returned to your card ending in 0045 within 3 to 5 business days.\n\nYour journey was scheduled from platform 12A on train number IC 203, departing at 07:35 AM and arriving at 10:20 AM.\nIf you need to rebook, I can offer you an alternative train tomorrow at 08:05 AM.\n\nFor confirmation, I will send a refund summary to your email address john.doe+travel26@gmail.com.\nPlease also note that you can track the refund status online at cityrail.com/refunds.\n\nIs there anything else I can help you with today?",
+    "variants": [
+      {
+        "key": "async_norm_on",
+        "label": "AsyncAI (norm on)",
+        "path": "results/example 1/async_websocket_norm_on.wav"
+      },
+      {
+        "key": "async_norm_off",
+        "label": "AsyncAI (norm off)",
+        "path": "results/example 1/async_websocket_norm_off.wav"
+      },
+      {
+        "key": "elevenlabs",
+        "label": "ElevenLabs",
+        "path": "results/example 1/elevenlabs_websocket.wav"
+      }
+    ]
+  },
+  {
+    "id": "example 2",
+    "transcript": "Let me explain how your refund was calculated.\n\nThe original ticket price was €75.60, and according to our policy we apply a 12.5 percent cancellation fee.\nSo the fee amount is calculated as:\n\nfee = 75.60 × 0.125\n\nThis equals approximately €9.45.\n\nTherefore, the final refund amount is:\n\nrefund = 75.60 − 9.45 = €66.15\n\nYou will receive this amount within 3 to 5 working days.",
+    "variants": [
+      {
+        "key": "async_norm_on",
+        "label": "AsyncAI (norm on)",
+        "path": "results/example 2/async_websocket_norm_on.wav"
+      },
+      {
+        "key": "async_norm_off",
+        "label": "AsyncAI (norm off)",
+        "path": "results/example 2/async_websocket_norm_off.wav"
+      },
+      {
+        "key": "elevenlabs",
+        "label": "ElevenLabs",
+        "path": "results/example 2/elevenlabs_websocket.wav"
+      }
+    ]
+  },
+  {
+    "id": "example 3",
+    "transcript": "Hello, I understand you are calling about your delayed shipment.\nYour package with tracking ID PKG-0045-US was shipped on 2026-03-12 and was expected to arrive within 2 to 3 days.\n\nThe total order value was £205.50, and the parcel weighs approximately 3.5 kilograms.\nAccording to the latest update at 16:40, the shipment is currently at our distribution center located at 12 slash 4 Baker Street.\n\nWe expect delivery today between 18:00 and 20:30.\nYou will receive an SMS notification shortly on your registered phone number 091 23 45 67.",
+    "variants": [
+      {
+        "key": "async_norm_on",
+        "label": "AsyncAI (norm on)",
+        "path": "results/example 3/async_websocket_norm_on.wav"
+      },
+      {
+        "key": "async_norm_off",
+        "label": "AsyncAI (norm off)",
+        "path": "results/example 3/async_websocket_norm_off.wav"
+      },
+      {
+        "key": "elevenlabs",
+        "label": "ElevenLabs",
+        "path": "results/example 3/elevenlabs_websocket.wav"
+      }
+    ]
+  }
+]
