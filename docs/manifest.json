@@ -17,6 +17,11 @@
         "key": "elevenlabs",
         "label": "ElevenLabs",
         "path": "results/example 1/elevenlabs_websocket.wav"
+      },
+      {
+        "key": "google_tts",
+        "label": "Google TTS",
+        "path": "results/example 1/google_tts_websocket.wav"
       }
     ]
   },
@@ -38,6 +43,11 @@
         "key": "elevenlabs",
         "label": "ElevenLabs",
         "path": "results/example 2/elevenlabs_websocket.wav"
+      },
+      {
+        "key": "google_tts",
+        "label": "Google TTS",
+        "path": "results/example 2/google_tts_websocket.wav"
       }
     ]
   },
@@ -59,6 +69,37 @@
         "key": "elevenlabs",
         "label": "ElevenLabs",
         "path": "results/example 3/elevenlabs_websocket.wav"
+      },
+      {
+        "key": "google_tts",
+        "label": "Google TTS",
+        "path": "results/example 3/google_tts_websocket.wav"
+      }
+    ]
+  },
+  {
+    "id": "example 4",
+    "transcript": "Sometimes ticket prices change based on demand.\n\nFor example:\n\nprice = base_price × demand_factor\n\nIf base_price equals $40\nand demand_factor equals 1.25,\n\nthen:\n\nprice = 40 × 1.25 = $50\n\nIf demand increases further and demand_factor becomes 1.5,\n\nthen:\n\nprice = 40 × 1.5 = $60",
+    "variants": [
+      {
+        "key": "async_norm_on",
+        "label": "AsyncAI (norm on)",
+        "path": "results/example 4/async_websocket_norm_on.wav"
+      },
+      {
+        "key": "async_norm_off",
+        "label": "AsyncAI (norm off)",
+        "path": "results/example 4/async_websocket_norm_off.wav"
+      },
+      {
+        "key": "elevenlabs",
+        "label": "ElevenLabs",
+        "path": "results/example 4/elevenlabs_websocket.wav"
+      },
+      {
+        "key": "google_tts",
+        "label": "Google TTS",
+        "path": "results/example 4/google_tts_websocket.wav"
       }
     ]
   }

@@ -1,0 +1,18 @@
+Sometimes ticket prices change based on demand.
+
+For example:
+
+price = base_price × demand_factor
+
+If base_price equals $40
+and demand_factor equals 1.25,
+
+then:
+
+price = 40 × 1.25 = $50
+
+If demand increases further and demand_factor becomes 1.5,
+
+then:
+
+price = 40 × 1.5 = $60

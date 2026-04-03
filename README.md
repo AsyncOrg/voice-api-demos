@@ -2,9 +2,11 @@
 
 This generates a static page that displays, per example, the transcript and playable audio clips for:
 
-- AsyncAI TTS with normalization **on**
-- AsyncAI TTS with normalization **off**
+- AsyncAI TTS with normalization **on** (shown on the demo page)
 - ElevenLabs
+- Google Cloud TTS (streaming WebSocket sample: `google_tts_websocket.wav`)
+
+Optional files such as `async_websocket_norm_off.wav` are copied for completeness but not shown on the page.
 
 ## Expected input folder layout
 
@@ -12,9 +14,10 @@ Default input path is `~/Desktop/normalization_results/` with subfolders like:
 
 - `example 1/`
   - `transcript.txt`
-  - `async_websocket_norm_on.wav`
-  - `async_websocket_norm_off.wav`
+  - `async_websocket_norm_on.wav` (if you accidentally save as `async_websocket_norm_on.wav.wav`, the build script still picks it up)
+  - `async_websocket_norm_off.wav` (optional)
   - `elevenlabs_websocket.wav`
+  - `google_tts_websocket.wav`
 
 ## Build the site (copies audio into docs/)
 
@@ -24,10 +27,18 @@ From this folder:
 python3 scripts/build_normalization_site.py --docs docs
 ```
 
+By default this **merges** files from `~/Desktop/normalization_results` into `docs/results`: it **does not delete** example folders that only exist under `docs/results`. Use **`--clean-results`** only when you want `docs/results` to become an **exact mirror** of Desktop (that mode removes anything not on Desktop).
+
+To refresh **`manifest.json`** from whatever is already in `docs/results` (no copy):
+
+```bash
+python3 scripts/build_normalization_site.py --results docs/results --docs docs
+```
+
 Outputs:
 
-- `docs/results/...` (copied audio + transcripts)
-- `docs/manifest.json` (used by the page)
+- `docs/results/...` (audio + transcripts; merged from Desktop unless `--clean-results`)
+- `docs/manifest.json` (built from **`docs/results`**, so it always matches what the site ships)
 
 Then open locally:
 
